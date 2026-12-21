@@ -164,11 +164,11 @@
         "wazuh-agent": "wazuh-agent"
       },
       "locked": {
-        "lastModified": 1797839288,
-        "narHash": "sha256-Hfl9CfUA+JehRTzuOsd+AhtyL7fwBu5xk181tZ7LFuU=",
+        "lastModified": 1797841689,
+        "narHash": "sha256-SBmLL7CgpnAec3PGMBzu56IQi5ejKRJgdCmtOeTk+l4=",
         "ref": "refs/heads/main",
-        "rev": "f54838490da170ea7904b5ff505da996d0cb620d",
-        "revCount": 14,
+        "rev": "7d51e7e39922db78bbedcbad4a59a4d2506d1a51",
+        "revCount": 16,
         "type": "git",
         "url": "ssh://git@github.com/eyenx/nixos-private.git"
       },
@@ -195,11 +195,11 @@
     },
     "nixpkgs-main": {
       "locked": {
-        "lastModified": 1797838912,
-        "narHash": "sha256-9e6XCUlZn6S3s4eRgSz20YzsqLWMot8N5kN7uR69/T0=",
+        "lastModified": 1797841224,
+        "narHash": "sha256-lAbIQBgN7PRqremcaxnViMfy0pIWvjYyX0n2FjQ2Ke4=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "9cefe937895e9afe3dc5f17421aa8aa07e5ad54a",
+        "rev": "c784dfbe5930c39a500a50d37b2be8bbe888e1dd",
         "type": "github"
       },
       "original": {
@@ -379,13 +379,13 @@
         "lastModified": 1796075601,
         "narHash": "sha256-bu8CZINGNuNI/wk06GzG3zWm0ZSpiqvdTTyRjIRVNeo=",
         "owner": "nealfennimore",
-        "repo": "wazuh-agent-nixos",
+        "repo": "wazuh-nixos",
         "rev": "969c4a05d5c7e5a266e066b46c4cff11a0736b8a",
         "type": "github"
       },
       "original": {
         "owner": "nealfennimore",
-        "repo": "wazuh-agent-nixos",
+        "repo": "wazuh-nixos",
         "type": "github"
       }
     }

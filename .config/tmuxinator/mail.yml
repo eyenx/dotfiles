@@ -9,4 +9,4 @@ windows:
       panes:
         - mu
         - matterhorn
-        - gomuks
+        - gomuks-terminal
