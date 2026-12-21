@@ -77,6 +77,7 @@ alias :q='exit'
 alias witch='which'
 alias mu='neomutt'
 alias mh='matterhorn'
+alias mb='matterbox'
 alias pm='ponymix'
 alias pmd='ponymix decrease 5'
 alias pmu='ponymix increase 5'
@@ -84,6 +85,7 @@ alias sa='ssh-add'
 alias s='ssh'
 alias j='ssh jmp'
 alias nsp='nix-shell -p $1 --run zsh'
+alias ,='NIX_PATH=/home/eye/.nix-defexpr/channels:nixpkgs=flake:nixpkgs/nixpkgs-unstable:/nix/var/nix/profiles/per-user/root/channels ,'
 
 #tmux
 alias txl='tmux list-sessions'
@@ -136,8 +138,8 @@ alias ghprd='gh pr create -d'
 alias pc=pre-commit
 
 # ai stuff
-alias gmn="NODE_NO_WARNINGS=1 gemini -p "
-alias ai="sgpt"
+alias gmn="NODE_NO_WARNINGS=1 gemini --model gemini-3.5-flash-lite"
+alias ai="sgpt --temperature 1.0 --model gpt-5.6-sol"
 alias aichangelog='ai "summarize this change as CHANGELOG $(git show HEAD)"'
 alias aicommit='ai "give me a conventional commit title for this change $(git diff --cached)"'
 #alias aifix="ai 'fix the following: $(xclip -o -se c)'"

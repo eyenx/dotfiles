@@ -90,7 +90,9 @@
             jq
             jwt-cli
             lazygit
+            python314Packages.oathtool
             pre-commit
+            pwgen
             yq-go
           ])
           # Security Tools
@@ -102,6 +104,7 @@
           # Security Tools
           (lib.optionals config.eyenx.devpkgs.tools.ai [
             claude-code
+            coder
             codex
             gemini-cli
             shell-gpt

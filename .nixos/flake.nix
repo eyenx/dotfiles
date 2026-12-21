@@ -5,6 +5,8 @@
     nixpkgs.url = "github:nixos/nixpkgs/nixos-26.05";
     nixpkgs-unstable.url = "github:nixos/nixpkgs/nixos-unstable";
     nixpkgs-main.url = "github:nixos/nixpkgs";
+    nix-index-database.url = "github:nix-community/nix-index-database";
+    #    nix-index-database.inputs.nixpkgs.follows = "nixpkgs-unstable";
 
     home-manager = {
       url = "github:nix-community/home-manager/release-26.05";
@@ -45,6 +47,7 @@
       impermanence,
       sops-nix,
       nixos-private,
+      nix-index-database,
       ...
     }@inputs:
     let
@@ -82,6 +85,7 @@
         impermanence.nixosModule
         home-manager.nixosModules.home-manager
         nixos-private.nixosModules.default
+        nix-index-database.nixosModules.default
         ./modules
       ];
     in

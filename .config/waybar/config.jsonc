@@ -3,7 +3,7 @@
   "position": "top",
   "modules-left": [
     "niri/workspaces",
-    "wlr/taskbar"
+    "niri/window"
   ],
   "modules-right": [
     "cpu",
@@ -18,6 +18,12 @@
   "reload_style_on_change": true,
   "tray": {
     "format": "{value:.10}"
+  },
+    "niri/window": {
+        "format": "{title}",
+        "icon": true,
+        "icon-size": 16,
+        "show-empty": false
   },
   "memory": {
     "interval": 10,

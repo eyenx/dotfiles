@@ -37,7 +37,6 @@
       chromium
       cilium-cli
       unstable.clipse
-      comma
       cosign
       difftastic
       deadnix
@@ -67,7 +66,6 @@
       mplayer
       nixd
       msmtp
-      nix-index
       notmuch
       notmuch-mutt
       oama
@@ -78,6 +76,7 @@
       ripgrep
       offlineimap
       slack
+      teams-for-linux
       ncpamixer
       neomutt
       neovim

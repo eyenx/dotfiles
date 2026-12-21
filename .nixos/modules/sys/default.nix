@@ -65,8 +65,11 @@
       pam.services.swaylock-plugin = { };
       pki.caCertificateBlacklist = [
         "Comodo AAA Services root"
-        "emSign ECC Root CA - G3"
       ];
+      pki.certificates = [
+        (builtins.readFile /persist/pki/ca.crt)
+      ];
+
     };
 
     # zsh everywhere
@@ -85,6 +88,9 @@
       gmp
       libtinfo
     ];
+
+    # comma
+    programs.nix-index-database.comma.enable = true;
 
     environment.shells = with pkgs; [ zsh ];
     users.defaultUserShell = pkgs.zsh;
