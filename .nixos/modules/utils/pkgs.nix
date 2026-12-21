@@ -55,6 +55,7 @@
       gammastep
       gimp
       gopass
+      gomuks-web
       imv
       lsof
       lbdb
