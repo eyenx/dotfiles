@@ -14,7 +14,6 @@
       gnumake
       gtk3
       gtk4
-      gtk-engine-murrine
       htop
       vim
       unzip
@@ -56,7 +55,6 @@
       gammastep
       gimp
       gopass
-      gomuks
       imv
       lsof
       lbdb
