@@ -5,6 +5,7 @@
     nixpkgs.url = "github:nixos/nixpkgs/nixos-26.11";
     nixpkgs-unstable.url = "github:nixos/nixpkgs/nixos-unstable";
     nixpkgs-main.url = "github:nixos/nixpkgs";
+    nixpkgs-25-05.url = "github:NixOS/nixpkgs/nixos-25.05";
     nix-index-database.url = "github:nix-community/nix-index-database";
     #    nix-index-database.inputs.nixpkgs.follows = "nixpkgs-unstable";
 

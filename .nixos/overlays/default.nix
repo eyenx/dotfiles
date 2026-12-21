@@ -21,4 +21,23 @@
       nurl = main.nurl;
       nix = main.nix;
     };
+
+  citrix_workspace =
+    final: prev:
+    let
+      old = import inputs.nixpkgs-25-05 {
+        system = prev.stdenv.hostPlatform.system;
+        config = {
+          allowUnfree = true;
+        };
+      };
+    in
+    {
+      citrix-workspace = prev.citrix-workspace.overrideAttrs (oa: {
+        buildInputs = (oa.buildInputs or [ ]) ++ [ old.webkitgtk_4_0 ];
+        meta = (oa.meta or { }) // {
+          broken = false;
+        };
+      });
+    };
 }

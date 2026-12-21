@@ -11,6 +11,13 @@
     # Allow unfree because we're not free :(
     nixpkgs.config = {
       allowUnfree = true;
+
+      # citrix workspace is awful and doesn't update their linux packages
+      permittedInsecurePackages = [
+        "libsoup-2.74.3"
+        "webkitgtk-2.42.4"
+      ];
+
       allowUnfreePredicate =
         pkg:
         builtins.elem (lib.getName pkg) [

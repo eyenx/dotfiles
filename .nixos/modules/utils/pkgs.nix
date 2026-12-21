@@ -35,6 +35,7 @@
       chart-testing
       chromium
       cilium-cli
+      citrix-workspace
       unstable.clipse
       cosign
       difftastic
